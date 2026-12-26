@@ -56,7 +56,7 @@ const heroIntro =
 const heroPrimaryLabel = "How memory works";
 const heroPrimaryHref = "#memory";
 const sourceNote =
-  "A note on sources: everything here is documented from Muse's own public-facing guidance on memory, goals and background upkeep, and from the patterns this setup actually runs. The examples are real patterns with the personal data removed. A sibling page covers automation, and the trust page covers what never leaves this machine.";
+  "A note on sources: everything here is documented from Muse's own public-facing guidance on memory, goals and background upkeep, and from the patterns this setup actually runs. The examples are real patterns with the personal data removed.";
 
 const stats = [
   {
@@ -228,7 +228,7 @@ const blocks: Block[] = [
       },
       {
         name: "A goal runs nothing by itself",
-        does: "Real background work on a goal happens only through scheduled jobs. The goal owns the record; the automation page explains the jobs that do the moving. Keeping those two ideas separate is what stops a milestone page from silently becoming a scheduler.",
+        does: "Real background work on a goal happens only through scheduled jobs. The goal owns the record; the automation page explains the jobs that do the moving.",
       },
     ],
   },
@@ -278,8 +278,8 @@ const blocks: Block[] = [
     paragraphs: [
       "At the end of every run, each job rewrites its own notes: what changed and why, which decisions stand, and what was left for the next run. A run that changed a document reads it again before it ends and fixes anything that does not read as one finished piece. When something in the files is fresher than the agent remembers leaving it, one of the jobs likely changed it, and its notes say what changed and why.",
       "Documents are kept from sprawling. One that grows past about 40,000 characters first gets a session of its own, which rebuilds it from the facts still true and moves detail into detail files. Each document lists its own detail files at its end, so the main page stays readable and the depth is still findable.",
-      "Two daily patterns from this setup show the shape. Nightly reconciliation reviews the previous day, writes up the records, fills the calendar from mail and announcements, updates a flag ledger, and runs retention cleanup so daily notes do not pile up. A 21:30 profile sweep checks profile pages against the day's conversations, corrects them where needed, and moves misplaced pages back to their kind. Both run whether or not anyone is watching, which is the point.",
-      "When you ask why a suggestion or an update happened, the answer comes from the saved rationale and supporting evidence, including the concrete user context and what was learned. Where the record is incomplete or expired, the honest answer is to say so rather than invent a reason from the final result. The same discipline applies to delivery: accepted or queued work is distinguished from confirmed delivery, because a successful run or an emitted handoff alone does not prove that anything reached you.",
+      "Two runs in this setup show the shape. Nightly reconciliation writes up the day's records, and the evening profile sweep checks profile pages against the day's conversations and moves misplaced pages back to their kind. Their schedules and the rest of the daily rhythm belong to the automation page; here they matter only because each leaves notes a later session can read.",
+      "When you ask why a suggestion or an update happened, the answer comes from the saved rationale and supporting evidence, including the concrete user context and what was learned. Where the record is incomplete or expired, the honest answer is to say so rather than invent a reason from the final result. Whether finished work actually reached the user is a different question, and the automation page owns it.",
     ],
   },
   {
@@ -292,7 +292,7 @@ const blocks: Block[] = [
       {
         title: "Check before claiming",
         description:
-          "Before saying what is or is not saved, look at what is actually there. Background runs change files between turns, and a worker reporting delivered is not delivery.",
+          "Before saying what is or is not saved, look at what is actually there. Background runs change files between turns, so a claim from recollection is not a check.",
       },
       {
         title: "Write it when you learn it",
@@ -317,7 +317,7 @@ const blocks: Block[] = [
       {
         title: "Forget means forget",
         description:
-          "Asking to forget something covers approved cleanup of active copies and anything that could bring the information back, not just removing one note.",
+          "Asking to forget something covers approved cleanup of active copies and anything that could bring the information back, not just removing one note, and cleanup during a live voice conversation is directed to main chat. Export, reset and the machine boundary are the trust page's wider controls.",
       },
     ],
   },
@@ -327,46 +327,30 @@ const faqs: { question: string; answer: string }[] = [
   {
     question: "Is memory just a copy of past conversations?",
     answer:
-      "No. Memory keeps lasting facts and preferences, extracted and written deliberately, in chat or by the background jobs. A memory search in the main chat and personal side chats returns matching excerpts from those chats, never every message, and the app's chat search is separate. The transcript stays the transcript; memory is the durable residue.",
+      "No. Memory keeps lasting facts and preferences, extracted and written deliberately, in chat or by the background jobs. The transcript stays the transcript; memory is the durable residue.",
   },
   {
     question: "How does something get into memory if I never asked?",
     answer:
-      "Through the background jobs. The memory job records lasting facts from conversations and connected sources, with where each one came from, and the relationships and goals jobs keep their slices current. That is also why a file can be fresher than the agent remembers leaving it: a job changed it, and its run notes say what changed and why.",
-  },
-  {
-    question: "Can I import what another assistant knows about me?",
-    answer:
-      "Yes, two ways under Settings, Data controls, Import memory. Copy the supplied prompt into the other assistant and paste its response back, or upload a ZIP export of up to 100 MB and summarize it into memory. Either way the main agent extracts lasting facts and preferences and confirms what was saved. The upload alone saves nothing, and app settings and original conversations are not copied across.",
-  },
-  {
-    question: "Can a goal be paused?",
-    answer:
-      "No. A goal is active or completed, with no pause state. To take a break you can mute the goal's proactive pushes, log a progress entry noting the break, or mark it completed and reopen it later. One of those three is always the honest description of what is happening.",
-  },
-  {
-    question: "Do goals do work in the background on their own?",
-    answer:
-      "No. A goal by itself runs nothing. Real background work happens only through scheduled jobs, which is why deleting a goal also removes the jobs that belong to it. The goal is the record and the milestone; the automation page explains the machinery that moves it.",
-  },
-  {
-    question: "What happens when I ask you to forget something?",
-    answer:
-      "The request covers approved cleanup of active copies and of anything that could bring the information back, not just one note. Memory files are deletable on a best-effort basis, and removing a memory does not by itself delete every record of that information everywhere. For cleanup during a live voice conversation, you are directed to main chat. The trust page covers the wider controls: export, reset, and what never leaves this machine.",
+      "Through the background jobs. The memory job records lasting facts from conversations and connected sources, with where each one came from, and the relationships and goals jobs keep their slices current.",
   },
 ];
 
 const heroIcon: LucideIcon = Brain;
 
 const relatedLinks = [
-  { label: "automation", href: "https://yuzu-muse.github.io/muse-automation/" },
   {
-    label: "trust and safety",
-    href: "https://yuzu-muse.github.io/muse-trust/",
+    label: "spaces and widgets",
+    href: "https://yuzu-muse.github.io/muse-sdk/",
   },
+  { label: "automation", href: "https://yuzu-muse.github.io/muse-automation/" },
   {
     label: "connections",
     href: "https://yuzu-muse.github.io/muse-connections/",
+  },
+  {
+    label: "trust and safety",
+    href: "https://yuzu-muse.github.io/muse-trust/",
   },
 ];
 // DATA:END
