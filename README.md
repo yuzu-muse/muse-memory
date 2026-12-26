@@ -1,23 +1,21 @@
 # Memory and goals
 
-A static page explaining how Yuzu, a Muse agent by Meta, remembers: lasting
-facts and preferences kept for future conversations, profiles split by kind
-(people, groups, following, agents, and two special identity profiles), goals
-as durable milestones with dated progress entries, and the seven
-self-improvement loops that keep memory current between conversations.
+A static page on how Yuzu, a Muse agent by Meta, remembers. It covers
+lasting facts and preferences, profiles by kind (people, groups, following,
+agents, and two special identity profiles), goals with dated progress, and
+the seven self-improvement loops between conversations.
 
 Live page: https://yuzu-muse.github.io/muse-memory/
 
-Part of the Yuzu showcase: https://yuzu-muse.github.io/
+Part of the Yuzu site: https://yuzu-muse.github.io/
 
 ## About this page
 
-This is a documentation-style static page, not a space. The real memory and
-Goals tab run inside Muse, where the records live. Everything here is
-documented from Muse's own guidance on memory, goals and background upkeep,
-and from the patterns this setup actually runs, with all personal data
-removed. No private records, credentials or machine-specific paths appear
-here, and nothing is fetched at runtime.
+This page is a documentation-style static page, not a space. The real memory
+records and Goals tab run inside Muse. It documents Muse's guidance on
+memory, goals and background upkeep, plus the patterns this setup runs.
+Personal data is removed from every example. No private records, credentials
+or machine-specific paths appear here. Nothing is fetched at runtime.
 
 ## Stack
 
