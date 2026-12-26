@@ -58,27 +58,6 @@ const heroPrimaryHref = "#memory";
 const sourceNote =
   "A note on sources: everything here is documented from Muse's own public-facing guidance on memory, goals and background upkeep, and from the patterns this setup actually runs. The examples are real patterns with the personal data removed.";
 
-const stats = [
-  {
-    value: "6",
-    label:
-      "memory sections: people, groups, following, agents, and two special identity profiles",
-  },
-  {
-    value: "1",
-    label: "level of goal nesting. A goal can have subgoals, nothing deeper",
-  },
-  {
-    value: "7",
-    label:
-      "self-improvement jobs keep memory, profiles, goals and related records current",
-  },
-  {
-    value: "2",
-    label: "goal states only: active or completed. There is no pause state",
-  },
-];
-
 type CardEntry = { icon: LucideIcon; title: string; detail: string };
 type NameRow = { name: string; does: string };
 type ListEntry = {
@@ -625,21 +604,6 @@ export function App() {
               <ArrowUpRight data-icon="inline-start" />
               yuzu-muse.github.io
             </a>
-          </div>
-          <div className="grid w-full grid-cols-2 gap-4 lg:grid-cols-4">
-            {stats.map((stat) => (
-              <div
-                key={stat.label}
-                className="flex min-h-24 flex-col justify-center gap-1 border bg-card px-4 py-3"
-              >
-                <span className="text-2xl font-semibold tracking-tight">
-                  {stat.value}
-                </span>
-                <span className="text-xs leading-relaxed text-muted-foreground">
-                  {stat.label}
-                </span>
-              </div>
-            ))}
           </div>
           <p className="max-w-3xl text-sm leading-relaxed text-muted-foreground">
             {sourceNote}
