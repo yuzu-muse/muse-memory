@@ -356,6 +356,8 @@ const faqs: { question: string; answer: string }[] = [
   },
 ];
 
+const heroIcon: LucideIcon = Brain;
+
 const relatedLinks = [
   { label: "automation", href: "https://yuzu-muse.github.io/muse-automation/" },
   {
@@ -369,6 +371,7 @@ const relatedLinks = [
 ];
 // DATA:END
 
+const HeroIcon = heroIcon;
 const avatarSrc = `${import.meta.env.BASE_URL}avatar.png`;
 
 function SectionHeading({
@@ -625,7 +628,7 @@ export function App() {
               href={heroPrimaryHref}
               className={cn(buttonVariants({ size: "lg" }), "h-11 px-5")}
             >
-              <Brain data-icon="inline-start" />
+              <HeroIcon data-icon="inline-start" />
               {heroPrimaryLabel}
             </a>
             <a
