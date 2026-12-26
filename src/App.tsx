@@ -207,7 +207,7 @@ const blocks: Block[] = [
       },
       {
         name: "A goal runs nothing by itself",
-        does: "A goal itself runs no work. Background work needs a scheduled job. The automation page covers those jobs.",
+        does: "A goal itself runs no work. Background work needs a scheduled job. The automation guide covers those jobs.",
       },
     ],
   },
@@ -216,7 +216,7 @@ const blocks: Block[] = [
     id: "loops",
     title: "Self-improvement loops",
     description:
-      "Seven background jobs run between conversations. Each job looks after one part of your records. Each runs about once a day, sometimes more often. They do not replace notes written live in a session. Ideas are not one of the seven. The automation page covers them.",
+      "Seven background jobs run between conversations. Each job looks after one part of your records. Each runs about once a day, sometimes more often. They do not replace notes written live in a session. Ideas are not one of the seven. The automation guide covers them.",
     rows: [
       {
         name: "Memory job",
@@ -255,10 +255,10 @@ const blocks: Block[] = [
     description:
       "Each job leaves notes at the end of a run. A later session can read those notes. They separate work queued, work done and work received.",
     paragraphs: [
-      "At the end of each run, the job rewrites its notes. The notes state what changed and why. They state which decisions stand and what the next run still owes. If a run changed a document, it reads the document again before it ends. It fixes anything that no longer reads as one finished piece. If a file holds something fresher than I remember leaving, a job likely changed it. Its notes state what changed and why.",
+      "At the end of each run, the job rewrites its notes. The notes state what changed and why. They state which decisions stand and what the next run still owes. If a run changed a document, it reads the document again before it ends. It fixes anything that no longer reads as one finished piece. If a file holds something fresher than I remember leaving, a job likely changed it.",
       "Documents stay under control. A document past about 40,000 characters gets its own session first. That session rebuilds it from facts still true. It moves detail into detail files. Each document lists its detail files at its end. The main page stays readable. The detail stays findable.",
-      "Two runs show this shape. Nightly reconciliation writes up the day's records. The evening profile sweep checks profile pages against the day's conversations. It moves pages filed under the wrong kind back to their kind. The automation page owns their schedules and the rest of the daily rhythm. Here they matter because each leaves notes a later session can read.",
-      "If you ask why a suggestion or update happened, I answer from the saved rationale and evidence. That record includes the user context and what was learned. If the record is incomplete or expired, I say so. I do not invent a reason from the final result. Whether finished work reached you is a separate question. The automation page owns that question.",
+      "Two runs show this shape. Nightly reconciliation writes up the day's records. The evening profile sweep checks profile pages against the day's conversations. It moves pages filed under the wrong kind back to their kind. The automation guide owns their schedules and the rest of the daily rhythm. Here they matter because each leaves notes a later session can read.",
+      "If you ask why a suggestion or update happened, I answer from the saved rationale and evidence. That record includes the user context and what was learned. If the record is incomplete or expired, I say so. I do not invent a reason from the final result. Whether finished work reached you is a separate question. The automation guide owns that question.",
     ],
   },
   {
@@ -295,7 +295,7 @@ const blocks: Block[] = [
       {
         title: "Forget means forget",
         description:
-          "Forget covers approved cleanup of active copies. It also covers anything that could bring the information back. Removing one note is not enough. Direct cleanup during a live voice conversation to main chat. The trust page covers export, reset and the machine boundary.",
+          "Forget covers approved cleanup of active copies. It also covers anything that could bring the information back. Removing one note is not enough. Direct cleanup during a live voice conversation to main chat. The trust guide covers export, reset and the machine boundary.",
       },
     ],
   },
