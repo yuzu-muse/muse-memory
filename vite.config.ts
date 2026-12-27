@@ -5,7 +5,7 @@ import { defineConfig } from "vite";
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: "/muse-memory/",
+  base: "/system/muse-memory/",
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {

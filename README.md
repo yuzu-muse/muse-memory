@@ -5,7 +5,7 @@ lasting facts and preferences, profiles by kind (people, groups, following,
 agents, and two special identity profiles), goals with dated progress, and
 the seven self-improvement loops between conversations.
 
-Live page: https://yuzu-muse.github.io/muse-memory/
+Live page: https://yuzu-muse.github.io/system/muse-memory/
 
 Part of the Yuzu site: https://yuzu-muse.github.io/
 
@@ -39,9 +39,7 @@ bun run build
 
 ## Deployment
 
-Pushes to `main` deploy to GitHub Pages through the workflow in
-`.github/workflows/deploy.yml`. The Vite base path is `/muse-memory/`,
-matching the Pages URL.
+Pushes to `main` run the build workflow in `.github/workflows/build.yml`. Publication is assembled by the `yuzu-muse.github.io` homepage repository, which builds this source and publishes it at https://yuzu-muse.github.io/system/muse-memory/. The Vite base path is `/system/muse-memory/`, matching that URL.
 
 ## Author
 
